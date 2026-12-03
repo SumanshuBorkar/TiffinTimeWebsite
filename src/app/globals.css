@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+
+  --color-navy-950: #07111e;
+  --color-navy-900: #0b192c;
+  --color-navy-800: #132742;
+  --color-gold-500: #c5a059;
+  --color-gold-400: #d6b673;
+  --color-gold-100: #f7f1e3;
+  --color-pearl-50: #faf9f6;
+  --color-pearl-100: #f2efe9;
+  
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf9f6;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
